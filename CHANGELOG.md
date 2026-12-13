@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.9.41] - 2026-12-13
+
 ### Security
 
 - **`atlassian/confluence:10.2.23` was rebuilt upstream**; the pin moved from `sha256:4c1660672430…` to `sha256:f4059bba5420…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -549,7 +553,8 @@ v1.2.0.
 
 - Shellcheck findings in both restore scripts.
 
-[Unreleased]: https://github.com/heyvaldemar/confluence-traefik-letsencrypt-docker-compose/compare/v1.9.40...HEAD
+[Unreleased]: https://github.com/heyvaldemar/confluence-traefik-letsencrypt-docker-compose/compare/v1.9.41...HEAD
+[1.9.41]: https://github.com/heyvaldemar/confluence-traefik-letsencrypt-docker-compose/compare/v1.9.40...v1.9.41
 [1.9.40]: https://github.com/heyvaldemar/confluence-traefik-letsencrypt-docker-compose/compare/v1.9.39...v1.9.40
 [1.9.39]: https://github.com/heyvaldemar/confluence-traefik-letsencrypt-docker-compose/compare/v1.9.38...v1.9.39
 [1.9.38]: https://github.com/heyvaldemar/confluence-traefik-letsencrypt-docker-compose/compare/v1.9.37...v1.9.38
