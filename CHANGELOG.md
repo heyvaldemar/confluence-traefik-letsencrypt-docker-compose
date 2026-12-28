@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`atlassian/confluence:10.2.23` was rebuilt upstream**; the pin moved from `sha256:bf3e51815527…` to `sha256:7f80f930622e…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.9.45] - 2026-12-20
 
